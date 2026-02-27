@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Closets And Wardrobes Williamsburg</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0d2b4e;
+    --navy-dark: #071a30;
+    --navy-mid: #1a3f6f;
+    --navy-light: #2a5298;
+    --gold: #c8a96e;
+    --gold-light: #e8d5a3;
+    --white: #ffffff;
+    --off-white: #f8f9fc;
+    --light-grey: #eef1f7;
+    --text-dark: #0d2b4e;
+    --text-mid: #3a4a6b;
+    --text-light: #6b7a99;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: var(--white); }
+  a { text-decoration: none; color: inherit; }
+
+  /* ── NAVBAR ── */
+  nav {
+    background: var(--white);
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 72px;
+    box-shadow: 0 2px 20px rgba(13,43,78,0.10);
+    border-bottom: 3px solid var(--navy);
+  }
+  .nav-brand { color: var(--navy); font-family: 'Poppins', sans-serif; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.01em; }
+  .nav-links a { color: var(--text-mid); margin-left: 30px; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; transition: color 0.3s; font-family: 'Poppins', sans-serif; }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-phone { background: var(--navy); color: var(--white); font-weight: 600; font-size: 0.88rem; padding: 10px 20px; border-radius: 4px; letter-spacing: 0.03em; transition: background 0.3s; font-family: 'Poppins', sans-serif; }
+  .nav-phone:hover { background: var(--navy-light); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-mid) 100%);
+    color: var(--white);
+    padding: 110px 40px 120px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+  }
+  .hero h1, .hero p, .hero a { position: relative; z-index: 1; }
+  .hero h1 { font-family: 'Poppins', sans-serif; font-size: 3.2rem; margin-bottom: 18px; line-height: 1.2; font-weight: 700; }
+  .hero h1 span { color: var(--gold); }
+  .hero p { font-size: 1.05rem; color: rgba(255,255,255,0.78); max-width: 620px; margin: 0 auto 40px; line-height: 1.85; font-weight: 300; font-family: 'Inter', sans-serif; }
+  .btn { display: inline-block; padding: 14px 34px; border-radius: 4px; font-weight: 600; font-size: 0.92rem; transition: all 0.3s; margin: 8px; letter-spacing: 0.05em; font-family: 'Poppins', sans-serif; }
+  .btn-primary { background: var(--gold); color: var(--navy-dark); }
+  .btn-primary:hover { background: #b8945a; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(200,169,110,0.4); }
+  .btn-outline { border: 2px solid rgba(255,255,255,0.6); color: var(--white); }
+  .btn-outline:hover { background: rgba(255,255,255,0.12); border-color: var(--white); }
+
+  /* ── SECTION COMMON ── */
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-title { text-align: center; font-family: 'Poppins', sans-serif; font-size: 2.1rem; margin-bottom: 12px; color: var(--navy); font-weight: 700; }
+  .section-subtitle { text-align: center; color: var(--text-light); margin-bottom: 55px; font-size: 0.97rem; line-height: 1.75; font-family: 'Inter', sans-serif; }
+  .section-line { width: 50px; height: 3px; background: var(--gold); margin: 0 auto 20px; border-radius: 2px; }
+
+  /* ── ABOUT ── */
+  .about { padding: 90px 40px; background: var(--white); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+  .about-text p { line-height: 1.85; color: var(--text-mid); margin-bottom: 16px; font-size: 0.96rem; font-family: 'Inter', sans-serif; }
+  .about-text a { color: var(--navy-light); font-weight: 500; }
+  .about-stats { display: flex; gap: 40px; margin-top: 35px; padding-top: 30px; border-top: 1px solid var(--light-grey); }
+  .stat .number { font-family: 'Poppins', sans-serif; font-size: 2.4rem; font-weight: 800; color: var(--navy); }
+  .stat .label { font-size: 0.75rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 4px; font-family: 'Poppins', sans-serif; }
+  .about-image-box {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-dark) 100%);
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0 20px 60px rgba(13,43,78,0.25);
+  }
+  .about-image-box img { width: 100%; border-radius: 10px; display: block; }
+  .about-image-caption { padding: 22px 24px; text-align: center; }
+  .about-image-caption h3 { font-family: 'Poppins', sans-serif; font-size: 1.15rem; color: var(--gold); margin-bottom: 6px; font-weight: 600; }
+  .about-image-caption p { color: rgba(255,255,255,0.65); font-size: 0.86rem; font-family: 'Inter', sans-serif; }
+
+  /* ── GALLERY ── */
+  .gallery-section { padding: 90px 0 100px; background: var(--off-white); }
+  .gal-header { text-align: center; margin-bottom: 55px; padding: 0 40px; }
+  .gal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; }
+  .gal-card { position: relative; overflow: hidden; cursor: pointer; aspect-ratio: 3/4; background: var(--navy); }
+  .gal-img { width: 100%; height: 100%; overflow: hidden; }
+  .gal-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94), filter 0.6s ease; filter: brightness(0.9); }
+  .gal-card:hover .gal-img img { transform: scale(1.07); filter: brightness(0.55); }
+  .gal-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,26,48,0.95) 0%, rgba(7,26,48,0.3) 55%, transparent 100%); opacity: 0.8; transition: opacity 0.4s; }
+  .gal-card:hover .gal-overlay { opacity: 1; }
+  .gal-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 28px 24px; }
+  .gal-info h4 { font-family: 'Poppins', sans-serif; font-size: 1.1rem; font-weight: 600; color: var(--white); margin-bottom: 5px; }
+  .gal-info p { font-size: 0.74rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0; transform: translateY(6px); transition: all 0.4s 0.1s ease; font-family: 'Inter', sans-serif; }
+  .gal-card:hover .gal-info p { opacity: 1; transform: translateY(0); }
+  .gal-card::after { content:''; position:absolute; top:14px; right:14px; width:22px; height:22px; border-top:1px solid var(--gold); border-right:1px solid var(--gold); opacity:0; transition:opacity 0.4s; }
+  .gal-card:hover::after { opacity:1; }
+  @media (max-width: 900px) { .gal-grid { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 560px) { .gal-grid { grid-template-columns: 1fr; } }
+
+  /* ── SERVICES ── */
+  .services { padding: 90px 40px; background: var(--white); }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+  .service-card {
+    padding: 38px 28px;
+    border: 1px solid var(--light-grey);
+    border-radius: 12px;
+    transition: all 0.3s;
+    text-align: center;
+    background: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--navy), var(--navy-light));
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-card:hover { border-color: transparent; box-shadow: 0 12px 40px rgba(13,43,78,0.12); transform: translateY(-4px); }
+  .service-icon { font-size: 2.4rem; margin-bottom: 18px; display: block; }
+  .service-card h3 { font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 12px; }
+  .service-card p { font-size: 0.87rem; color: var(--text-mid); line-height: 1.75; font-family: 'Inter', sans-serif; }
+  .services-cta { text-align: center; margin-top: 55px; background: var(--navy); border-radius: 14px; padding: 45px 40px; }
+  .services-cta h3 { font-family: 'Poppins', sans-serif; color: var(--white); font-size: 1.4rem; font-weight: 600; margin-bottom: 14px; }
+  .services-cta a { color: var(--gold); font-weight: 600; font-size: 1.05rem; font-family: 'Poppins', sans-serif; }
+
+  /* ── WHY US ── */
+  .why { padding: 90px 40px; background: var(--navy); }
+  .why .section-title { color: var(--white); }
+  .why .section-subtitle { color: rgba(255,255,255,0.55); }
+  .why .section-line { background: var(--gold); }
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+  .why-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    padding: 38px 28px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s;
+  }
+  .why-card:hover { background: rgba(255,255,255,0.10); border-color: rgba(200,169,110,0.4); transform: translateY(-4px); }
+  .why-card .icon { font-size: 2.4rem; margin-bottom: 18px; display: block; }
+  .why-card h3 { font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 600; color: var(--gold-light); margin-bottom: 12px; }
+  .why-card p { font-size: 0.87rem; color: rgba(255,255,255,0.65); line-height: 1.75; font-family: 'Inter', sans-serif; }
+  .why-card a { color: var(--gold); font-weight: 500; }
+
+  /* ── FAQ ── */
+  .faq { padding: 90px 40px; background: var(--off-white); }
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  .faq-item { border: 1px solid #dde3ee; border-radius: 10px; margin-bottom: 14px; overflow: hidden; background: var(--white); }
+  .faq-question { padding: 20px 26px; font-weight: 600; color: var(--navy); cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; background: var(--white); transition: background 0.2s; font-family: 'Poppins', sans-serif; }
+  .faq-question:hover { background: var(--light-grey); }
+  .faq-answer { padding: 20px 26px; color: var(--text-mid); line-height: 1.85; font-size: 0.92rem; border-top: 1px solid var(--light-grey); display: none; font-family: 'Inter', sans-serif; }
+  .faq-item.open .faq-answer { display: block; }
+  .faq-item.open .faq-question { background: var(--navy); color: var(--white); }
+  .arrow { transition: transform 0.3s; font-size: 0.8rem; }
+  .faq-item.open .arrow { transform: rotate(180deg); }
+
+  /* ── CONTACT ── */
+  .contact { padding: 90px 40px; background: var(--navy-dark); color: var(--white); }
+  .contact .section-title { color: var(--white); }
+  .contact .section-subtitle { color: rgba(255,255,255,0.55); }
+  .contact .section-line { background: var(--gold); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .contact-info-label { color: var(--gold); margin-bottom: 7px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; font-family: 'Poppins', sans-serif; }
+  .contact-info-value { color: rgba(255,255,255,0.80); margin-bottom: 28px; font-size: 0.94rem; line-height: 1.65; font-family: 'Inter', sans-serif; }
+  .contact-info-value a { color: var(--gold-light); }
+  .hours-box { background: rgba(255,255,255,0.06); border-radius: 10px; padding: 26px; border: 1px solid rgba(200,169,110,0.25); margin-bottom: 20px; }
+  .hours-box h4 { color: var(--gold); margin-bottom: 12px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.8px; font-family: 'Poppins', sans-serif; font-weight: 600; }
+  .hours-box p { color: rgba(255,255,255,0.70); font-size: 0.91rem; line-height: 1.9; font-family: 'Inter', sans-serif; }
+  .map-box { background: rgba(255,255,255,0.06); border-radius: 10px; padding: 22px; border: 1px solid rgba(200,169,110,0.25); }
+  .map-box h4 { color: var(--gold); margin-bottom: 10px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.8px; font-family: 'Poppins', sans-serif; font-weight: 600; }
+  .map-box p { color: rgba(255,255,255,0.60); font-size: 0.88rem; margin-bottom: 14px; font-family: 'Inter', sans-serif; }
+
+  /* ── RELATED ── */
+  .related { padding: 45px 40px; background: var(--light-grey); }
+  .related h4 { color: var(--navy); margin-bottom: 18px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; font-family: 'Poppins', sans-serif; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tag { background: var(--white); border: 1px solid #cdd4e8; border-radius: 20px; padding: 6px 16px; font-size: 0.79rem; color: var(--text-mid); transition: all 0.2s; cursor: default; font-family: 'Inter', sans-serif; }
+  .tag:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy-dark); color: rgba(255,255,255,0.45); padding: 32px 40px; text-align: center; font-size: 0.82rem; border-top: 1px solid rgba(255,255,255,0.08); font-family: 'Inter', sans-serif; }
+  footer a { color: var(--gold); }
+  .footer-links { margin-bottom: 14px; }
+  .footer-links a { margin: 0 14px; font-size: 0.84rem; color: rgba(255,255,255,0.60); transition: color 0.2s; font-family: 'Poppins', sans-serif; font-weight: 500; }
+  .footer-links a:hover { color: var(--gold); }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; }
+    .services-grid, .why-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    nav { padding: 0 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <img src="https://image2url.com/r2/default/images/1772174080011-a71d7cae-2eee-4c82-abb9-da27cf356fdf.png" alt="Logo" style="height:42px; width:auto; object-fit:contain;" />
+  <div class="nav-brand"></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#services">Services</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="tel:3477538142" class="nav-phone">📞 347-753-8142</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Custom <span> Closets & Wardrobes</span><br>Built for Your Home</h1>
+  <p>Williamsburg's trusted destination for luxury custom storage solutions. We craft bespoke walk-in closets, sliding door wardrobes, and built-in storage with contemporary Italian design.</p>
+  <a href="#services" class="btn btn-primary" style="position:relative; z-index:10;">Explore Services</a>
+  <a href="#contact" class="btn btn-outline" style="position:relative; z-index:10;">Book a Consultation</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-line"></div>
+    <h2 class="section-title">About Our Studio</h2>
+    <p class="section-subtitle">Expert craftsmanship meets contemporary design in the heart of Williamsburg</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Custom Closets And Wardrobes Williamsburg is your trusted expert cabinet maker specializing in custom <a href=" https://annagratia.com/wardrobes "style="color: blue;">closets and wardrobes designed </a>
+ for modern homes.</p>
+        <p>Transform your home with custom closets and wardrobes designed for modern living. We specialize in luxury walk-in closets, <a href="https://annagratia.com/wardrobes">sliding door wardrobes</a>, built-in wardrobes, and bespoke storage solutions. Our contemporary Italian designs combine elegant aesthetics with functional organization.</p>
+        <p>We offer modular wardrobe systems, custom closet organizers, and designer wardrobe doors in premium finishes. Perfect for bedrooms, hallways, and dressing rooms. Our custom storage solutions feature sliding doors, swing doors, folding doors, and glass panels — all crafted with adjustable shelving, hanging rods, drawers, and premium accessories.</p>
+        <p>Whether you need a compact bedroom wardrobe or an expansive walk-in closet, we deliver tailored solutions that maximize space and enhance organization with timeless elegance and style for your home.</p>
+        <div class="about-stats">
+          <div class="stat"><div class="number">100%</div><div class="label">Custom Made</div></div>
+          <div class="stat"><div class="number">Expert</div><div class="label">Cabinet Makers</div></div>
+          <div class="stat"><div class="number">🇮🇹</div><div class="label">Italian Design</div></div>
+        </div>
+      </div>
+      <div class="about-image-box">
+        <img src="https://annagratia.com/wp-content/uploads/2024/07/caccaro_armadi_ap_tot_08.jpg" alt="Italian Wardrobe Design">
+        <div class="about-image-caption">
+          <h3>Italian Design Excellence</h3>
+          <p>Contemporary aesthetics combined with superior craftsmanship and quality materials.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery-section">
+  <div class="gal-header container">
+    <div class="section-line"></div>
+    <h2 class="section-title">Our Work Gallery</h2>
+    <p class="section-subtitle">Discover the custom storage transformations we create for Williamsburg homes every day.</p>
+  </div>
+  <div class="gal-grid">
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/GZ_web-8-1.jpg" alt="Luxury Walk-In Closet"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Luxury Walk-In Closet</h4><p>Expansive, fully organized walk-in closet systems</p></div>
+    </div>
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/1c_1_caccaro-tec_13837-copia-1-1.jpg" alt="Sliding Door Wardrobe"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Sliding Door Wardrobe</h4><p>Space-saving sliding door designs in premium finishes</p></div>
+    </div>
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/Pag-12-13_Bassa.jpg" alt="Built-In Wardrobes"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Built-In Wardrobes</h4><p>Seamless built-in solutions tailored to your space</p></div>
+    </div>
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/GZ_web-3-1.jpg" alt="Folding Doors"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Folding Doors</h4><p>Flexible modular configurations for any room</p></div>
+    </div>
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/caccaro_armadi_ap_tot_11.jpg" alt="Dressing Room Design"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Dressing Room Design</h4><p>Elegant dressing room storage with mirror panels</p></div>
+    </div>
+    <div class="gal-card">
+      <div class="gal-img"><img src="https://annagratia.com/wp-content/uploads/2024/07/GZ_web-4-1.jpg" alt="Custom Closet Organizers"></div>
+      <div class="gal-overlay"></div>
+      <div class="gal-info"><h4>Custom Closet Organizers</h4><p>Precision-built organizers with shelving and drawers</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-line"></div>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">From custom walk-in closets to modular wardrobe systems, we offer complete storage solutions for every space.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">🚶</span>
+        <h3>Luxury Walk-In Closets</h3>
+        <p>Our signature service. Fully custom walk-in closets designed to maximize your space with elegant Italian-inspired cabinetry, adjustable shelving, hanging rods, and premium accessories.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🪟</span>
+        <h3>Sliding Door Wardrobes</h3>
+        <p>Space-saving <a href=" https://www.google.com/maps?cid=7969767452761670857 "style="color: blue;">sliding door wardrobe systems</a>
+  in a wide range of finishes. Perfect for bedrooms and hallways where swing space is limited, without compromising on style.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🏠</span>
+        <h3>Built-In Wardrobes</h3>
+        <p>Seamless built-in wardrobe solutions that integrate perfectly with your walls. Custom dimensions, finishes, and internal configurations to match your exact needs.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🗄️</span>
+        <h3>Modular Wardrobe Systems</h3>
+        <p>Flexible modular wardrobe systems that can be configured and reconfigured as your needs change. Mix and match components for a truly personalized storage solution.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🪞</span>
+        <h3>Designer Wardrobe Doors</h3>
+        <p>Choose from swing, folding, sliding, and glass panel wardrobe doors in premium finishes. Our designer doors elevate any wardrobe into a statement piece for your home.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🔧</span>
+        <h3>Custom Closet Organizers</h3>
+        <p>Precision-crafted closet organizers featuring drawers, shelves, hanging rods, and bespoke accessories. Designed to bring order and elegance to any closet space.</p>
+      </div>
+    </div>
+    <div class="services-cta">
+      <h3>Ready to transform your storage space?</h3>
+      <a href="tel:3477538142">📞 Call 347-753-8142 to Book a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container">
+    <div class="section-line"></div>
+    <h2 class="section-title">Why Choose Us?</h2>
+    <p class="section-subtitle">We bring together Italian design, expert craftsmanship, and premium materials.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="icon">🇮🇹</span>
+        <h3>Contemporary Italian Design</h3>
+        <p>Our wardrobes and closets feature sophisticated Italian-inspired aesthetics that combine timeless elegance with modern functionality for a truly premium result.</p>
+      </div>
+      <div class="why-card">
+        <span class="icon">🔨</span>
+        <h3>Expert Cabinet Makers</h3>
+        <p>Our experienced team of <a href="https://www.google.com/maps?cid=7969767452761670857">cabinet makers</a> are trained in the latest techniques and committed to delivering exceptional craftsmanship for every client.</p>
+      </div>
+      <div class="why-card">
+        <span class="icon">⭐</span>
+        <h3>Premium Quality Materials</h3>
+        <p>From our finishes to our hardware, we use only the highest quality materials. Your satisfaction and long-lasting storage solutions are our top priorities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-line"></div>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-subtitle">Everything you need to know about our custom closets and wardrobes</p>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          What types of custom closets and wardrobes do you offer?
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          We offer a comprehensive range of custom storage solutions including luxury walk-in closets, sliding door wardrobes, built-in wardrobes, and bespoke storage systems. Our wardrobe doors come in sliding, swing, folding, and glass panel styles. Internally, we configure each unit with adjustable shelving, hanging rods, drawers, and custom accessories — all in a variety of premium finishes and contemporary Italian-inspired designs to match your home perfectly.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          How do I book a consultation or get a quote?
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          You can book a consultation or request a quote by calling us at <strong>347-753-8142</strong> or visiting our website at <a href="https://annagratia.com/wardrobes" target="_blank">annagratia.com/wardrobes</a>. We're open Monday through Friday from 9am to 6pm, and Saturday from 10am to 4pm. During your consultation, we'll discuss your space, style preferences, and storage needs to design the perfect custom solution for your home.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFAQ(this)">
+          What payment methods do you accept?
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          We accept both cash and all major credit cards for your convenience. Payment terms will be discussed during your consultation, and we're happy to work with you to ensure a smooth and transparent process from design to installation.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-line"></div>
+    <h2 class="section-title">Visit Us</h2>
+    <p class="section-subtitle">Custom Closets And Wardrobes Williamsburg — Your trusted custom wardrobe studio in Brooklyn, NY</p>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-info-label">Address</p>
+        <p class="contact-info-value">129 Havemeyer St 115 Ste 115<br>Brooklyn, NY 11211</p>
+        <p class="contact-info-label">Phone</p>
+        <p class="contact-info-value"><a href="tel:3477538142">347-753-8142</a></p>
+        <p class="contact-info-label">Website</p>
+        <p class="contact-info-value"><a href="https://annagratia.com/wardrobes" target="_blank">annagratia.com/wardrobes</a></p>
+        <p class="contact-info-label">Payment Methods</p>
+        <p class="contact-info-value">Cash &amp; All Major Credit Cards</p>
+        <a href="tel:3477538142" class="btn btn-primary" style="margin-top:8px;">📞 Call to Book Now</a>
+      </div>
+      <div>
+        <div class="hours-box">
+          <h4>Working Hours</h4>
+          <p>Monday – Friday &nbsp;|&nbsp; 9:00 AM – 6:00 PM<br>Saturday &nbsp;|&nbsp; 10:00 AM – 4:00 PM</p>
+        </div>
+        <div class="map-box">
+          <h4>Find Us on Google Maps</h4>
+          <p>Directions, reviews, and more.</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2520533289185!2d-73.95671589999999!3d40.7124675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259ccca755179%3A0x6e9a4d45cc5444c9!2sCustom%20Closets%20And%20Wardrobes%20Williamsburg!5e0!3m2!1sen!2sus!4v1772194611770!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="100%" height="240" style="border:0; border-radius:8px; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED SEARCHES -->
+<section class="related">
+  <div class="container">
+    <h4>Related Searches</h4>
+    <div class="tags">
+      <span class="tag">cabinet maker</span>
+      <span class="tag">custom closets</span>
+      <span class="tag">custom wardrobes</span>
+      <span class="tag">walk in closets</span>
+      <span class="tag">sliding door wardrobes</span>
+      <span class="tag">built in wardrobes</span>
+      <span class="tag">luxury closets</span>
+      <span class="tag">modern wardrobes</span>
+      <span class="tag">closet design</span>
+      <span class="tag">wardrobe systems</span>
+      <span class="tag">custom closet organizers</span>
+      <span class="tag">bedroom wardrobes</span>
+      <span class="tag">contemporary closets</span>
+      <span class="tag">Italian wardrobes</span>
+      <span class="tag">closet storage solutions</span>
+      <span class="tag">modular wardrobes</span>
+      <span class="tag">custom storage</span>
+      <span class="tag">wardrobe doors</span>
+      <span class="tag">closet cabinets</span>
+      <span class="tag">designer wardrobes</span>
+      <span class="tag">bespoke closets</span>
+      <span class="tag">Brooklyn</span>
+      <span class="tag">NY</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="#about">About Us</a>
+    <a href="#services">Our Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <p>129 Havemeyer St 115 Ste 115, Brooklyn, NY 11211 &nbsp;|&nbsp; 347-753-8142 &nbsp;|&nbsp; Mon–Fri: 9am–6pm &nbsp;|&nbsp; Sat: 10am–4pm</p>
+  <br>
+  <p>© Custom Closets And Wardrobes Williamsburg. All rights reserved.</p>
+  <p style="margin-top:8px; color:rgba(255,255,255,0.30);">Custom Closets | Built-In Wardrobes | Walk-In Closets | Williamsburg, Brooklyn, NY</p>
+</footer>
+
+<script>
+  function toggleFAQ(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+
+</body>
+</html>
